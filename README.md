@@ -69,11 +69,6 @@ What can I say, **Habit Tracker** keeps track of your habits :fireworks: :ok_han
 
 ![Custom theme](screenshots/layout-theme.png)
 
-## Getting started
-
-Below you'll find the instructions for setting up the project locally and a walkthrough video, where I'm following these instructions. 
-
-[![local-dev-thumbnail](https://user-images.githubusercontent.com/58401630/159131748-9181af46-22c3-4648-ae18-e82572f4843c.png)](https://youtu.be/-Iv88vi71gM)
 
 ### Clone repo and install dependencies
 
